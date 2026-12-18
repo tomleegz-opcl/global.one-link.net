@@ -1,0 +1,19 @@
+global.one-link.net 旧页面 -> www.onelinkdcs.com 新页面 对照表
+检查时间：2026-12-18 17:15（北京时间）。下列新页面在 zh-hk / zh-cn / en 三种语言下均返回 HTTP 200。
+{lang} 由访客浏览器语言决定：zh-CN / zh-Hans / zh-SG -> zh-cn；其他 zh（zh-HK、zh-TW 等）-> zh-hk；其他语言 -> en。
+
+旧路径                                   新路径（{lang} = zh-hk | zh-cn | en）                       说明
+/                                        https://www.onelinkdcs.com/{lang}/                          首页
+/index.html                              https://www.onelinkdcs.com/{lang}/                          首页
+/about.html                              https://www.onelinkdcs.com/{lang}/about/                    关于我们
+/services.html                           https://www.onelinkdcs.com/{lang}/services/                 服务总览
+/services-dc-construction.html           https://www.onelinkdcs.com/{lang}/services/white-space-fit-out/   数据中心规划与建设 -> 白区装修与综合布线（最接近）
+/services-operations.html                https://www.onelinkdcs.com/{lang}/services/facilities-management/   运维（24/7 设施与 IT 运维）-> 数据中心设施管理
+/services-maintenance.html               https://www.onelinkdcs.com/{lang}/services/it-hardware-maintenance/ 售后维保（多品牌第三方维保）-> IT 硬件维保与备件
+/services-gpu-delivery.html              https://www.onelinkdcs.com/{lang}/services/it-ai-deployment/   GPU 全栈交付 -> IT 与 AI 基础设施部署
+/success-stories.html                    https://www.onelinkdcs.com/{lang}/projects/                 成功案例 -> 项目案例
+/contact.html                            https://www.onelinkdcs.com/{lang}/contact/                  联系我们
+其他任何路径（如 /xyz.html）             https://www.onelinkdcs.com/{lang}/                          默认到新站首页
+/old/ 及 /old/ 下所有路径                不跳转，直接显示保留的旧版网站
+
+可选：?to=about/ 可手动指定新站内的目标路径（仅接受字母、数字、- 和 /）。

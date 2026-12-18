@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ONE LINK — Website Moved | 網站已遷移</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.onelinkdcs.com/">
+<noscript>
+  <meta http-equiv="refresh" content="5; url=https://www.onelinkdcs.com/">
+  <style>.js-only { display: none !important; }</style>
+</noscript>
+<link rel="icon" href="/images/logo-mark.png" type="image/png">
+<style>
+  :root { --green: #03a84e; --green-dark: #028a40; --ink: #1c2b33; --muted: #5b6b73; --line: #e3e9ec; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang HK", "PingFang SC", "Microsoft JhengHei", "Microsoft YaHei", "Noto Sans CJK TC", "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: linear-gradient(180deg, #f3faf6 0%, #f7f9fa 100%);
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px 16px;
+  }
+  .card {
+    width: 100%; max-width: 640px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-top: 5px solid var(--green);
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(16, 40, 30, .08);
+    padding: 40px 40px 32px;
+    text-align: center;
+  }
+  .brand { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 22px; }
+  .brand img { width: 56px; height: 56px; display: block; }
+  .brand span { font-size: 24px; font-weight: 800; letter-spacing: 2px; }
+  .icon {
+    width: 64px; height: 64px; margin: 0 auto 18px;
+    border-radius: 50%; background: rgba(3, 168, 78, .1);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--green); font-size: 28px; font-weight: 700;
+  }
+  .msg { margin: 0 0 10px; font-size: 18px; line-height: 1.65; }
+  .msg.sub { font-size: 16px; color: #33444c; }
+  .msg a { color: var(--green-dark); text-decoration: none; font-weight: 600; }
+  .nw { white-space: nowrap; }
+  .count { color: var(--green); font-weight: 800; font-variant-numeric: tabular-nums; padding: 0 2px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 22px 0; }
+  .btn {
+    display: inline-block; margin-top: 14px;
+    padding: 13px 34px;
+    background: var(--green); color: #fff !important;
+    font-size: 17px; font-weight: 700; text-decoration: none;
+    border-radius: 999px;
+    box-shadow: 0 4px 12px rgba(3, 168, 78, .28);
+    transition: background .15s;
+  }
+  .btn:hover, .btn:focus { background: var(--green-dark); }
+  .dest { margin: 14px 0 0; font-size: 13px; color: var(--muted); word-break: break-all; }
+  .foot { margin: 26px 0 0; font-size: 12px; color: #8a989f; }
+  /* old archive (/old/...) not found: no redirect */
+  .is-old .redirect-only, .is-old .icon-redirect { display: none !important; }
+  .is-new .old-only { display: none !important; }
+  @media (max-width: 480px) {
+    .card { padding: 30px 20px 24px; border-radius: 12px; }
+    .brand img { width: 48px; height: 48px; }
+    .brand span { font-size: 21px; }
+    .msg { font-size: 16px; }
+    .msg.sub { font-size: 15px; }
+    .btn { display: block; padding: 13px 20px; }
+  }
+</style>
+<script>
+  // Mark early so /old/ pages never flash the redirect notice.
+  (function () {
+    var p = (location.pathname || "/").toLowerCase();
+    document.documentElement.className = (p === "/old" || p.indexOf("/old/") === 0) ? "is-old" : "is-new";
+  })();
+</script>
+</head>
+<body>
+  <main class="card">
+    <div class="brand">
+      <img src="/images/logo-mark.png" alt="ONE LINK" width="56" height="56">
+      <span>ONE LINK</span>
+    </div>
+
+    <div class="redirect-only">
+      <div class="icon icon-redirect" aria-hidden="true">&#8594;</div>
+
+      <p class="msg" lang="zh-Hant">ONE LINK 網站已遷移至新網址 <a href="https://www.onelinkdcs.com/" class="lnk">www.onelinkdcs.com</a><span class="js-only">，<span class="nw"><span class="count" data-count>5</span> 秒後自動跳轉。</span></span></p>
+      <p class="msg sub" lang="zh-Hans">ONE LINK 网站已迁移至新网址 <a href="https://www.onelinkdcs.com/" class="lnk">www.onelinkdcs.com</a><span class="js-only">，<span class="nw"><span class="count" data-count>5</span> 秒后自动跳转。</span></span></p>
+      <p class="msg sub" lang="en">The ONE LINK website has moved to <a href="https://www.onelinkdcs.com/" class="lnk">www.onelinkdcs.com</a>.<span class="js-only"> <span class="nw">Redirecting in <span class="count" data-count>5</span> seconds.</span></span></p>
+
+      <hr>
+      <a class="btn" id="go" href="https://www.onelinkdcs.com/">立即前往 / Go now</a>
+      <p class="dest js-only" id="dest"></p>
+    </div>
+
+    <div class="old-only">
+      <p class="msg" lang="zh-Hant">找不到此頁面。</p>
+      <p class="msg sub" lang="zh-Hans">找不到此页面。</p>
+      <p class="msg sub" lang="en">Page not found.</p>
+      <hr>
+      <a class="btn" href="/old/">舊版網站首頁 / 旧版网站首页 / Previous website home</a>
+    </div>
+
+    <p class="foot">&copy; ONE LINK</p>
+  </main>
+
+<script>
+(function () {
+  var NEW_SITE = "https://www.onelinkdcs.com";
+  var SECONDS = 5;
+  var path = (location.pathname || "/").toLowerCase();
+
+  // The old website archive under /old/ is kept as-is and never redirects.
+  if (path === "/old" || path.indexOf("/old/") === 0) return;
+
+  // Old page path -> matching page path on the new site (language prefix added below)
+  var PAGE_MAP = {
+    "": "",
+    "index.html": "",
+    "index.htm": "",
+    "about.html": "about/",
+    "about": "about/",
+    "contact.html": "contact/",
+    "contact": "contact/",
+    "services.html": "services/",
+    "services": "services/",
+    "services-dc-construction.html": "services/white-space-fit-out/",
+    "services-dc-construction": "services/white-space-fit-out/",
+    "services-gpu-delivery.html": "services/it-ai-deployment/",
+    "services-gpu-delivery": "services/it-ai-deployment/",
+    "services-maintenance.html": "services/it-hardware-maintenance/",
+    "services-maintenance": "services/it-hardware-maintenance/",
+    "services-operations.html": "services/facilities-management/",
+    "services-operations": "services/facilities-management/",
+    "success-stories.html": "projects/",
+    "success-stories": "projects/",
+    "projects.html": "projects/"
+  };
+
+  function pickLang() {
+    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || navigator.userLanguage || ""];
+    var l = String(langs[0] || "").toLowerCase();
+    if (/^zh-(cn|hans|sg)/.test(l)) return "zh-cn";
+    if (/^zh/.test(l)) return "zh-hk";
+    return "en";
+  }
+
+  function pagePath() {
+    // optional explicit override: ?to=about/  (only simple relative paths accepted)
+    var m = /[?&]to=([^&#]*)/.exec(location.search || "");
+    if (m) {
+      var t = decodeURIComponent(m[1]).replace(/^\/+/, "");
+      if (/^[a-z0-9\-\/]*$/i.test(t)) return t ? t.replace(/\/?$/, "/") : "";
+    }
+    var p = path.replace(/^\/+/, "").replace(/\/+$/, "");
+    if (Object.prototype.hasOwnProperty.call(PAGE_MAP, p)) return PAGE_MAP[p];
+    var file = p.split("/").pop();
+    if (Object.prototype.hasOwnProperty.call(PAGE_MAP, file)) return PAGE_MAP[file];
+    return ""; // unknown path -> new homepage
+  }
+
+  var lang = pickLang();
+  var target = NEW_SITE + "/" + lang + "/" + pagePath();
+
+  document.getElementById("go").href = target;
+  var links = document.querySelectorAll("a.lnk");
+  for (var k = 0; k < links.length; k++) links[k].href = target;
+  document.getElementById("dest").textContent = target.replace(/^https?:\/\//, "");
+
+  var left = SECONDS;
+  var counts = document.querySelectorAll("[data-count]");
+  function show(n) { for (var i = 0; i < counts.length; i++) counts[i].textContent = String(n); }
+  var timer = setInterval(function () {
+    left -= 1;
+    if (left <= 0) {
+      clearInterval(timer);
+      show(0);
+      location.replace(target);
+    } else {
+      show(left);
+    }
+  }, 1000);
+})();
+</script>
+</body>
+</html>
